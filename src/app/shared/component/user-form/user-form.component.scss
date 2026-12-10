@@ -1,0 +1,115 @@
+// Main Background
+.container {
+  min-height: 100vh;
+}
+
+// Form Card
+.form-card {
+  border: none;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+// Heading
+.form-title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.form-subtitle {
+  color: #7f8c8d;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.required-info {
+  font-size: 12px;
+  color: #e74c3c;
+}
+
+// Labels
+.form-group label {
+  font-weight: 600;
+  color: #34495e;
+  margin-bottom: 8px;
+}
+
+// Inputs
+.form-control {
+  border: 1px solid #dcdde1;
+  border-radius: 7px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+// Focus Effect
+.form-control:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.12);
+}
+
+// Invalid Inputs
+.ng-invalid.ng-touched,
+.ng-invalid.ng-dirty {
+  border-color: #e74c3c;
+  border-width: 1px;
+}
+
+// Valid Inputs
+.ng-valid.ng-touched {
+  border-color: #2ecc71;
+}
+
+// Validation Messages
+.text-danger {
+  display: block;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+// Radio Buttons
+.form-check-input {
+  cursor: pointer;
+}
+
+.form-check-input:checked {
+  background-color: #6c63ff;
+  border-color: #6c63ff;
+}
+
+.form-check-label {
+  cursor: pointer;
+  font-weight: 400 !important;
+}
+
+// Checkbox
+input[type="checkbox"] {
+  accent-color: #6c63ff;
+  cursor: pointer;
+}
+
+// Submit Button
+.btn-primary {
+  background: linear-gradient(135deg, #6c63ff, #4834d4);
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(108, 99, 255, 0.3);
+}
+
+// Disabled Button
+.btn-primary:disabled {
+  background: #b2bec3;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
